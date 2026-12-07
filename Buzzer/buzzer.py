@@ -7,13 +7,14 @@ p = parallel.Parallel()
 # Hexadecimal values for the pins
 BUZZER_ONLY = 0x01  # Pin 2 (Data 0)
 LED_ONLY    = 0x02  # Pin 3 (Data 1)
-BOTH_ON     = 0x03  # Pin 2 AND Pin 3 together (0x01 + 0x02)
+BOTH_ON     = 0x02  # Pin 2 AND Pin 3 together (0x01 + 0x02)
 BOTH_OFF    = 0x00  # Turn everything off
 
-print("LPT Obstacle Detector with LED & Buzzer Running...")
+print("LPT Obstacle Detector with LED & Buzzer Runninggg...")
 
 try:
     while True:
+        
         # Read Pin 10 (ACK). 
         # Returns 0 if an obstacle pulls it LOW, 1 if the path is clear.
         obstacle_detected = not p.getInAcknowledge() 

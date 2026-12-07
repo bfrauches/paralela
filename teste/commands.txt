@@ -1,0 +1,27 @@
+    1  sudo poweroff
+    2  apt-get install git
+    3  s
+    4  git
+    5  sudo apt update 
+    6  sudo apt install git
+    7  git clone https://github.com/JfOliveira2003/LPT-StrikesBack.git
+    8  cd Downloads
+    9  sudo apt install ./code
+   10  sudo apt install ./code_1.135.0-1787669172_amd64.deb '
+   11  sudo apt install ./code_1.135.0-1787669172_amd64.deb
+   12  htop
+   13  sudo apt install htop
+   14  htop
+   15  python3 -m venv <name_of_the_environment>
+   16  python3 -m venv
+   17  ls
+   18  mkdir teste
+   19  cd teste/
+   20  python3
+   21  python3 -m venv teste
+   22  sudo install python3.13-venv
+   23  sudo su
+   24  python3 -m venv teste
+   25  ./teste/bin/pip install pyparallel
+   26  sudo ./teste/bin/python3 ./teste/exemplo.py 
+   27  history >> commands.txt
